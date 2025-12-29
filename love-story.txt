@@ -1,0 +1,107 @@
+Transpose: +1
+6 - [etu] - [etu] -
+3 - [wru] - [wru] -
+4 - [qet] - [qet] -
+5 - [wry] - [wry] -
+6 - [etu] - [etu] -
+3 - [wru] - [wru] -
+4 - [qet] - [qet] -
+5 - [wry] - [wry] -
+[6x] - [etu] - [etu] -
+[3z] - [wru] - [wru] -
+[4j] - [qet] - [qet] -
+[5j] - k - [wrysl] - [wryk] -
+[6j] - [etu] - [etu] -
+[3h] - [wru] - f - [wruh] - k -
+[4j] - [qet] - [qet] -
+5 - [wry] - [wry] -
+[6x] - [etu] - [etu] -
+[3z] - [wru] - [wru] -
+[4j] - [qet] - [qet] -
+[5j] - k - [wrysl] - [wryk] -
+[6j] - [etu] - [etu] -
+[3h] - [wru] - [wru] - f -
+[4j] - [qet] - [qet] - j-
+[5j] - [wrys] - [wry] - k -
+6 - [etul] -l - [etul] -
+3 - [wruz] - [wru] - j -
+4 - [qetl] - [qetl] - l -
+[5k] - [wry] - [wry] - j-
+6 - [etul] -l - [etul] -
+3 - [wruz] - [wru] - j -
+4 - [qetl] - k - [qetl] - x -
+[5z] - [wry] - [wry] - k -
+6 - [etul] -l - [etul] -
+3 - [wruz] - [wru] - j -
+4 - [qetl] - k - [qetl] - k -
+[5j] - [wry] - [wry] - h -
+[6j] - [etu] - [etu] -
+3 - [wru] - [wru] -
+4 - [qet] - [qet] -
+5 - [wry] - [wry] -
+[6x] - [etu] - [etu] -
+[3z] - [wru] - [wru] -
+[4j] - [qet] - [qet] -
+[5j] - k - [wrysl] - [wryk] -
+[6j] - [etu] - [etu] -
+[3h] - [wru] - [wru] - f -
+[4j] - [qet] - [qet] - j-
+[5j] - [wrys] - [wry] - k -
+6 - [etul] -l - [etul] -
+3 - [wruz] - [wru] - j -
+4 - [qetl] - [qetl] - l -
+[5k] - [wry] - [wry] - j-
+6 - [etul] -l - [etul] -
+3 - [wruz] - [wru] - j -
+4 - [qetl] - k - [qetl] - x -
+[5z] - [wry] - [wry] - k -
+6 - [etul] -l - [etul] -
+3 - [wruz] - [wru] - j -
+4 - [qetl] - k - [qetl] - k -
+[5j] - [wry] - [wry] - h -
+[6j] - [etu] - [etu] -
+3 - [wru] - [wru] -
+4 - [qet] - [qet] -
+5 - [wry] - [wry] -
+[6x] - [etu] - [etu] -
+[3z] - [wru] - [wru] -
+[4j] - [qet] - [qet] -
+[5j] - k - [wrysl] - [wryk] -
+[6j] - [etu] - [etu] -
+[3h] - [wru] - [wru] - h -
+[4j] - [qet] - [qet] -
+[5k] - [wrys] - [wry] -
+6 - [etul] -l - [etul] -
+3 - [wruz] - [wru] - j -
+4 - [qetl] - [qetl] - l -
+[5k] - [wry] - [wry] - j-
+6 - [etul] -l - [etul] -
+3 - [wruz] - [wru] - j -
+4 - [qetl] - k - [qetl] - x -
+[5z] - [wry] - [wry] - k -
+6 - [etul] -l - [etul] -
+3 - [wruz] - [wru] - j -
+4 - [qetl] - k - [qetl] - k -
+[5j] - [wry] - [wry] - h -
+[6j] - [etu] - [etu] -
+3 - [wru] - [wru] -
+4 - [qetf] - [qeth] -
+[5k] - [wryj] - [wry] - f -
+[6f] - [etu] -
+3 - [wru] -
+4 - [qetf] - h -
+[5k] - [wry] - j - h -
+[6j] - [etu] - [etu] -
+3 - [wru] - [wru] -
+4 - [qetf] - h -
+[5k] - [wryj] - h -
+[6f] - [etu] -
+[3d] - [wru] -
+[4p] - [qet] -
+- p - [5p] - [wryo] - o -
+[6] - [etu] -
+[3] - [wru] -
+[4] - [qet] -
+[5] - [wry] -
+6 0 e t u p s f k - 
+[slm]
